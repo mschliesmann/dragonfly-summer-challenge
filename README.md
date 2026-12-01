@@ -16,4 +16,4 @@ A web portal built for Dragonfly Hot Yoga's "99 Days of Summer" challenge, where
 - Firebase Authentication, Cloud Firestore, and Firebase Hosting
 
 ## About
-Built as a team final project for INFOSYS424 at the University of Wisconsin–Madison for our client, Dragonfly Hot Yoga (May 2022).
+Built as a team final project for INFOSYS 424 at the University of Wisconsin–Madison for our client, Dragonfly Hot Yoga (May 2022).
