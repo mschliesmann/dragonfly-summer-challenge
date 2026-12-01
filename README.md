@@ -2,7 +2,7 @@
 
 A web portal built for Dragonfly Hot Yoga's "99 Days of Summer" challenge, where members track the classes they take over the summer and work toward prize tiers.
 
-**Live site:** https://daysofsummer-2f297.web.app/
+**Live Site:** https://daysofsummer-2f297.web.app/
 
 ## Features
 - **Member accounts:** sign up, sign in, and sign out with Firebase Authentication
@@ -16,4 +16,4 @@ A web portal built for Dragonfly Hot Yoga's "99 Days of Summer" challenge, where
 - Firebase Authentication, Cloud Firestore, and Firebase Hosting
 
 ## About
-Built with my team of classmates at the University of Wisconsin–Madison for our client, Dragonfly Hot Yoga (May 2022).
+Built with a team of classmates at the University of Wisconsin–Madison for our client, Dragonfly Hot Yoga (May 2022).
